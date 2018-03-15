@@ -14,7 +14,7 @@ This class focuses on the design and construction of an ARM based embedded syste
     * Fall: Not Offered
     * Spring: 28
 * Syllabus: We have a university private github instance at IU. I keep the materials on this side. Unfortunately, this makes it more difficult to share. I have migrated most of the material over to the commercial github. If there is lecture material that you would like to see, please let me know and I will send it to you directly. 
-    * [Course Material](E210/Entry.md)
+    * [[Course Material|Entry]]
 
 ## C335 Computer Structures
 
